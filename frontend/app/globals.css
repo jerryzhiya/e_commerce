@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-poppins), "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", georgia, serif;
+}
+
+:root {
+  --alabaster: #F8F7F4;
+  --obsidian: #0D0D0D;
+  --stone: #6E6A63;
+  --champagne: #E2DDD5;
+  --gold: #B4975A;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--alabaster);
+  color: var(--obsidian);
+}
+
+body {
+  background-color: var(--alabaster);
+  color: var(--obsidian);
+  font-family: var(--font-sans);
+  font-feature-settings: "kern" 1, "liga" 1;
+  -webkit-font-smoothing: antialiased;
+}
