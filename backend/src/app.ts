@@ -98,7 +98,7 @@ app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
   });
 });
 
-const server = app.listen(env.PORT, () => {
+const server = app.listen(env.PORT, "0.0.0.0", () => {
   console.log(
     `D & N API server (${env.NODE_ENV}) listening on port ${env.PORT}`
   );
