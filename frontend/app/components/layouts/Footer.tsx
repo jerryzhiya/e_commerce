@@ -116,7 +116,7 @@ export function Footer() {
 
       {/* Floating WhatsApp Private Concierge Pill */}
       <a
-        href="https://wa.me/2348000000000"
+        href="https://wa.me/2348121402627"
         target="_blank"
         rel="noreferrer"
         className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 border border-[#B4975A] bg-[#161616] px-4 py-3 text-[10px] font-medium uppercase tracking-[0.18em] text-[#F8F7F4] shadow-xl transition hover:bg-[#B4975A] hover:text-[#0D0D0D]"
